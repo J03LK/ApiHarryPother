@@ -1,0 +1,13 @@
+/* Estilos adicionales personalizados */
+.character-card {
+    transition: all 0.3s ease;
+}
+
+.character-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.house-gryffindor { background-color: #740001; }
+.house-slytherin { background-color: #1a472a; }
+.house-ravenclaw { background-color: #0e1a40; }
+.house-hufflepuff { background-color: #ecb939; }
